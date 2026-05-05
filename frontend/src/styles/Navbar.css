@@ -1,0 +1,47 @@
+/* Navbar Styling */
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.navbar-brand:hover {
+  color: #667eea !important;
+}
+
+.nav-link {
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #667eea !important;
+}
+
+.navbar-text {
+  display: flex;
+  align-items: center;
+}
+
+.logout-btn {
+  min-width: 88px;
+}
+
+.navbar-nav .nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-nav .nav-link,
+.navbar-nav .logout-btn {
+  white-space: nowrap;
+}
+
+.btn-outline-light:hover {
+  background-color: #667eea;
+  border-color: #667eea;
+}

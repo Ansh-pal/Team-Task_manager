@@ -1,0 +1,35 @@
+/* Projects Page Styling */
+.project-card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.project-card .card-title {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.project-card .card-text {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.project-meta {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.project-admin {
+  color: #667eea;
+  font-weight: 500;
+}

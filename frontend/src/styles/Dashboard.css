@@ -1,0 +1,96 @@
+.dashboard-page {
+  --dash-accent: #0d6efd;
+  --dash-card-border: #e9ecef;
+}
+
+.dashboard-title {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.dashboard-card {
+  border: 1px solid var(--dash-card-border);
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(16, 24, 40, 0.06);
+}
+
+.stat-card {
+  border: 1px solid var(--dash-card-border);
+  border-radius: 12px;
+  padding: 1rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  min-height: 110px;
+}
+
+.stat-card.warning {
+  background: linear-gradient(180deg, #fffef7 0%, #fff8e8 100%);
+}
+
+.stat-card.danger {
+  background: linear-gradient(180deg, #fff7f7 0%, #ffecec 100%);
+}
+
+.stat-label {
+  color: #6c757d;
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #1f2a37;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  margin-bottom: 0.35rem;
+}
+
+.completion-badge {
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #eef4ff;
+  border: 1px solid #d6e4ff;
+  border-radius: 8px;
+  color: #1b4b91;
+}
+
+.project-progress-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.project-progress-item {
+  padding: 0.75rem;
+  border: 1px solid #edf2f7;
+  border-radius: 10px;
+  background-color: #fcfdff;
+}
+
+.overdue-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.overdue-item {
+  padding: 0.7rem;
+  border-left: 3px solid #dc3545;
+  background-color: #fff8f8;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-actions {
+    width: 100%;
+  }
+
+  .dashboard-actions .btn {
+    flex: 1;
+  }
+}
